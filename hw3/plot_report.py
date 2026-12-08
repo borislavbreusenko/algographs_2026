@@ -5,6 +5,7 @@ from collections import Counter
 import csv
 import math
 from pathlib import Path
+import textwrap
 
 import matplotlib
 matplotlib.use("Agg")
@@ -142,6 +143,64 @@ def PlotFamily(pdf, family, rows):
     SavePage(pdf, fig)
 
 
+def Conclusions(pdf, rows):
+    def Change(baseline, measured):
+        if measured <= baseline:
+            return f"быстрее в {baseline / measured:.2f} раза"
+        return f"медленнее в {measured / baseline:.2f} раза"
+
+    parts = ["К базовому Push-Relabel с FIFO добавлены две эвристики: Global relabel (gr) "
+             "пересчитывает расстояния до стока обратным BFS после каждых |V| операций "
+             "push/relabel, включая начальные push; Highest-label (hl) выбирает активную "
+             "вершину максимальной высоты, при равенстве высот используется FIFO. "
+             "optimized сочетает обе эвристики."]
+    if all(r["status"] == "pass" for r in rows):
+        parts.append(f"Во всех {len(rows)} запусках получен правильный максимальный поток.")
+    else:
+        parts.append(f"Правильный ответ получен в {sum(r['status'] == 'pass' for r in rows)} "
+                     f"из {len(rows)} запусков.")
+    parts.append("Выигрыш зависит от структуры графа, а сочетание эвристик "
+                 "не всегда лучше каждой по отдельности. Выводы относятся к одному запуску "
+                 "на граф и режим; время чтения файлов не учитывается.")
+    paragraphs = [" ".join(parts)]
+
+    own = [r for r in rows if r["generated"]]
+    if own:
+        text = ("Для генерации выбран граф с короткими путями и плотным блоком. При n вершинах "
+                "k=floor((n-2)/2) вершин образуют пути s-u-t; оставшиеся d=n-2-k внутренних "
+                "вершин образуют блок с дугами в обе стороны между каждой парой. Исток соединён "
+                "с одной вершиной блока, каждая вершина блока соединена со стоком. Все ёмкости "
+                "равны 1, максимальный поток равен k+1. Дуги в сток записываются перед внутренними "
+                "дугами блока, поэтому единственная единица потока, поступившая в блок, сразу "
+                "отправляется в сток. Baseline выполняет O(n) работы, а Global при BFS "
+                "просматривает O(n²) дуг, экономя лишь O(n) обычной работы. ")
+        largest = max(r["n"] for r in own)
+        pair = {r["version"]: r for r in own if r["n"] == largest}
+        if all(pair[v]["status"] == "pass" for v in ("baseline", "gr")):
+            base, gr = pair["baseline"], pair["gr"]
+            text += (f"Это видно при n={largest}: baseline {base['time_ms']:.6f} мс, "
+                     f"gr {gr['time_ms']:.6f} мс, то есть gr {Change(base['time_ms'], gr['time_ms'])}. "
+                     f"Обычных relabel стало {gr['relabels']} вместо {base['relabels']}, "
+                     f"но потребовалось глобальных обходов: {gr['global_relabels']}.")
+        paragraphs.append(text)
+
+    fig = plt.figure(figsize=(8.27, 11.69))
+    fig.text(0.07, 0.95, "Выводы", fontsize=19, weight="bold")
+    y = 0.90
+    for paragraph in paragraphs:
+        lines = textwrap.wrap(paragraph, width=94)
+        bottom = y - len(lines) * 10 * 1.45 / (11.69 * 72)
+        if bottom < 0.07:
+            SavePage(pdf, fig)
+            fig = plt.figure(figsize=(8.27, 11.69))
+            fig.text(0.07, 0.95, "Выводы (продолжение)", fontsize=19, weight="bold")
+            y = 0.90
+            bottom = y - len(lines) * 10 * 1.45 / (11.69 * 72)
+        fig.text(0.07, y, "\n".join(lines), va="top", fontsize=10, linespacing=1.45)
+        y = bottom - 0.045
+    SavePage(pdf, fig)
+
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -158,6 +217,7 @@ def main():
         for generated, family in families:
             selected = [r for r in rows if r["generated"] == generated and r["family"] == family]
             PlotFamily(pdf, family, selected)
+        Conclusions(pdf, rows)
     print(target.resolve())
 
 
