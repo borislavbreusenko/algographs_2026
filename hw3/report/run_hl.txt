@@ -1,0 +1,29 @@
+version=hl
+tests="/Users/borislav/files/courses/msc/03. Алгографы/algographs_hw1/hw3/tests"
+time_limit_seconds=60
+Time excludes graph reading; initial pushes are counted.
+ac/n1024.txt version=hl status=pass expected=503518672 max_flow=503518672 pushes=219472 relabels=108905 global_relabels=0 time_ms=244.628041
+ac/n128.txt version=hl status=pass expected=60141144 max_flow=60141144 pushes=16272 relabels=9132 global_relabels=0 time_ms=3.473333
+ac/n256.txt version=hl status=pass expected=123645054 max_flow=123645054 pushes=41353 relabels=21053 global_relabels=0 time_ms=13.624375
+ac/n512.txt version=hl status=pass expected=242056019 max_flow=242056019 pushes=65429 relabels=31301 global_relabels=0 time_ms=37.639584
+ak/n1024.txt version=hl status=pass expected=511 max_flow=511 pushes=66682 relabels=42420 global_relabels=0 time_ms=1.206500
+ak/n16384.txt version=hl status=pass expected=8191 max_flow=8191 pushes=16795642 relabels=10509300 global_relabels=0 time_ms=327.972417
+ak/n2048.txt version=hl status=pass expected=1023 max_flow=1023 pushes=264442 relabels=166772 global_relabels=0 time_ms=4.666375
+ak/n4096.txt version=hl status=pass expected=2047 max_flow=2047 pushes=1053178 relabels=661236 global_relabels=0 time_ms=19.751250
+ak/n8192.txt version=hl status=pass expected=4095 max_flow=4095 pushes=4203514 relabels=2633204 global_relabels=0 time_ms=80.372958
+genrmf_long/n1024.txt version=hl status=pass expected=1521 max_flow=1521 pushes=675608 relabels=501692 global_relabels=0 time_ms=19.950750
+genrmf_long/n16384.txt version=hl status=pass expected=5347 max_flow=5347 pushes=113861151 relabels=105224475 global_relabels=0 time_ms=3994.420542
+genrmf_long/n2048.txt version=hl status=pass expected=1988 max_flow=1988 pushes=142197 relabels=90910 global_relabels=0 time_ms=3.744583
+genrmf_long/n4096.txt version=hl status=pass expected=2653 max_flow=2653 pushes=5710944 relabels=4581965 global_relabels=0 time_ms=174.577000
+genrmf_long/n8192.txt version=hl status=pass expected=4349 max_flow=4349 pushes=54094623 relabels=48386120 global_relabels=0 time_ms=1865.314125
+rlg_wide/n1024.txt version=hl status=pass expected=119728 max_flow=119728 pushes=98943 relabels=60718 global_relabels=0 time_ms=2.784792
+rlg_wide/n16384.txt version=hl status=pass expected=1928944 max_flow=1928944 pushes=186228583 relabels=115513958 global_relabels=0 time_ms=8150.060667
+rlg_wide/n2048.txt version=hl status=pass expected=231943 max_flow=231943 pushes=2373489 relabels=1331271 global_relabels=0 time_ms=81.532458
+rlg_wide/n4096.txt version=hl status=pass expected=459349 max_flow=459349 pushes=15466737 relabels=7398290 global_relabels=0 time_ms=528.715959
+rlg_wide/n8192.txt version=hl status=pass expected=925185 max_flow=925185 pushes=28039741 relabels=14185841 global_relabels=0 time_ms=926.291875
+vision_grid/n1024.txt version=hl status=pass expected=27026 max_flow=27026 pushes=24683 relabels=21008 global_relabels=0 time_ms=0.760666
+vision_grid/n16384.txt version=hl status=pass expected=422218 max_flow=422218 pushes=5604469 relabels=5472347 global_relabels=0 time_ms=180.178208
+vision_grid/n2048.txt version=hl status=pass expected=52091 max_flow=52091 pushes=139095 relabels=123592 global_relabels=0 time_ms=3.956084
+vision_grid/n4096.txt version=hl status=pass expected=110451 max_flow=110451 pushes=580340 relabels=536687 global_relabels=0 time_ms=15.741584
+vision_grid/n8192.txt version=hl status=pass expected=215198 max_flow=215198 pushes=1752364 relabels=1685305 global_relabels=0 time_ms=51.774458
+total=24 passed=24 failed=0 timeouts=0

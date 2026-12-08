@@ -1,0 +1,194 @@
+[
+  {
+    "path": "genrmf_long/n1024.txt",
+    "family": "genrmf_long",
+    "n": 1008,
+    "m": 4332,
+    "seed": 0,
+    "max_flow": 1521
+  },
+  {
+    "path": "genrmf_long/n2048.txt",
+    "family": "genrmf_long",
+    "n": 2058,
+    "m": 9065,
+    "seed": 0,
+    "max_flow": 1988
+  },
+  {
+    "path": "genrmf_long/n4096.txt",
+    "family": "genrmf_long",
+    "n": 4096,
+    "m": 18368,
+    "seed": 0,
+    "max_flow": 2653
+  },
+  {
+    "path": "genrmf_long/n8192.txt",
+    "family": "genrmf_long",
+    "n": 8200,
+    "m": 37620,
+    "seed": 0,
+    "max_flow": 4349
+  },
+  {
+    "path": "genrmf_long/n16384.txt",
+    "family": "genrmf_long",
+    "n": 16335,
+    "m": 75614,
+    "seed": 0,
+    "max_flow": 5347
+  },
+  {
+    "path": "rlg_wide/n1024.txt",
+    "family": "rlg_wide",
+    "n": 1026,
+    "m": 3056,
+    "seed": 0,
+    "max_flow": 119728
+  },
+  {
+    "path": "rlg_wide/n2048.txt",
+    "family": "rlg_wide",
+    "n": 2050,
+    "m": 6112,
+    "seed": 0,
+    "max_flow": 231943
+  },
+  {
+    "path": "rlg_wide/n4096.txt",
+    "family": "rlg_wide",
+    "n": 4098,
+    "m": 12224,
+    "seed": 0,
+    "max_flow": 459349
+  },
+  {
+    "path": "rlg_wide/n8192.txt",
+    "family": "rlg_wide",
+    "n": 8194,
+    "m": 24448,
+    "seed": 0,
+    "max_flow": 925185
+  },
+  {
+    "path": "rlg_wide/n16384.txt",
+    "family": "rlg_wide",
+    "n": 16386,
+    "m": 48896,
+    "seed": 0,
+    "max_flow": 1928944
+  },
+  {
+    "path": "ak/n1024.txt",
+    "family": "ak",
+    "n": 1022,
+    "m": 1531,
+    "seed": null,
+    "max_flow": 511
+  },
+  {
+    "path": "ak/n2048.txt",
+    "family": "ak",
+    "n": 2046,
+    "m": 3067,
+    "seed": null,
+    "max_flow": 1023
+  },
+  {
+    "path": "ak/n4096.txt",
+    "family": "ak",
+    "n": 4094,
+    "m": 6139,
+    "seed": null,
+    "max_flow": 2047
+  },
+  {
+    "path": "ak/n8192.txt",
+    "family": "ak",
+    "n": 8190,
+    "m": 12283,
+    "seed": null,
+    "max_flow": 4095
+  },
+  {
+    "path": "ak/n16384.txt",
+    "family": "ak",
+    "n": 16382,
+    "m": 24571,
+    "seed": null,
+    "max_flow": 8191
+  },
+  {
+    "path": "ac/n128.txt",
+    "family": "ac",
+    "n": 128,
+    "m": 8128,
+    "seed": 0,
+    "max_flow": 60141144
+  },
+  {
+    "path": "ac/n256.txt",
+    "family": "ac",
+    "n": 256,
+    "m": 32640,
+    "seed": 0,
+    "max_flow": 123645054
+  },
+  {
+    "path": "ac/n512.txt",
+    "family": "ac",
+    "n": 512,
+    "m": 130816,
+    "seed": 0,
+    "max_flow": 242056019
+  },
+  {
+    "path": "ac/n1024.txt",
+    "family": "ac",
+    "n": 1024,
+    "m": 523776,
+    "seed": 0,
+    "max_flow": 503518672
+  },
+  {
+    "path": "vision_grid/n1024.txt",
+    "family": "vision_grid",
+    "n": 1026,
+    "m": 6016,
+    "seed": 0,
+    "max_flow": 27026
+  },
+  {
+    "path": "vision_grid/n2048.txt",
+    "family": "vision_grid",
+    "n": 2027,
+    "m": 11970,
+    "seed": 0,
+    "max_flow": 52091
+  },
+  {
+    "path": "vision_grid/n4096.txt",
+    "family": "vision_grid",
+    "n": 4098,
+    "m": 24320,
+    "seed": 0,
+    "max_flow": 110451
+  },
+  {
+    "path": "vision_grid/n8192.txt",
+    "family": "vision_grid",
+    "n": 8283,
+    "m": 49322,
+    "seed": 0,
+    "max_flow": 215198
+  },
+  {
+    "path": "vision_grid/n16384.txt",
+    "family": "vision_grid",
+    "n": 16386,
+    "m": 97792,
+    "seed": 0,
+    "max_flow": 422218
+  }
+]

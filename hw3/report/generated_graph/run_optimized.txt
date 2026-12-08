@@ -1,0 +1,10 @@
+version=optimized
+tests="/Users/borislav/files/courses/msc/03. Алгографы/algographs_hw1/hw3/generated_graph"
+time_limit_seconds=60
+Time excludes graph reading; initial pushes are counted.
+n1026.txt version=optimized status=pass expected=513 max_flow=513 pushes=1026 relabels=257 global_relabels=1 time_ms=0.585542
+n130.txt version=optimized status=pass expected=65 max_flow=65 pushes=130 relabels=33 global_relabels=1 time_ms=0.008083
+n2050.txt version=optimized status=pass expected=1025 max_flow=1025 pushes=2050 relabels=513 global_relabels=1 time_ms=2.795167
+n258.txt version=optimized status=pass expected=129 max_flow=129 pushes=258 relabels=65 global_relabels=1 time_ms=0.025625
+n514.txt version=optimized status=pass expected=257 max_flow=257 pushes=514 relabels=129 global_relabels=1 time_ms=0.132041
+total=5 passed=5 failed=0 timeouts=0

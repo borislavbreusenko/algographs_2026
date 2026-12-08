@@ -1,0 +1,37 @@
+[
+  {
+    "path": "n130.txt",
+    "n": 130,
+    "m": 4225,
+    "family": "generated_graph",
+    "max_flow": 65
+  },
+  {
+    "path": "n258.txt",
+    "n": 258,
+    "m": 16641,
+    "family": "generated_graph",
+    "max_flow": 129
+  },
+  {
+    "path": "n514.txt",
+    "n": 514,
+    "m": 66049,
+    "family": "generated_graph",
+    "max_flow": 257
+  },
+  {
+    "path": "n1026.txt",
+    "n": 1026,
+    "m": 263169,
+    "family": "generated_graph",
+    "max_flow": 513
+  },
+  {
+    "path": "n2050.txt",
+    "n": 2050,
+    "m": 1050625,
+    "family": "generated_graph",
+    "max_flow": 1025
+  }
+]

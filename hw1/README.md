@@ -11,7 +11,7 @@
 
 ## Сборка
 
-Из корня репозитория, C++23:
+Из папки `hw1`, C++23:
 
 ```bash
 clang++ -std=c++23 -O3 -DNDEBUG -march=native -Wall -Werror -Wsign-compare solution/solution.cpp -o ./dfvs

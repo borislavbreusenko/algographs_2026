@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+/hw1/dfvs
+/hw3/report/solution
+/hw3/report/previous/

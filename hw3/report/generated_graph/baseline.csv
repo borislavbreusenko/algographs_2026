@@ -1,0 +1,6 @@
+path,family,n,m,version,status,expected,max_flow,pushes,relabels,global_relabels,time_ms,time_limit_ms,message
+"n1026.txt","generated_graph",1026,263169,"baseline","pass",513,513,1026,513,0,0.017750,60000.000000,""
+"n130.txt","generated_graph",130,4225,"baseline","pass",65,65,130,65,0,0.002125,60000.000000,""
+"n2050.txt","generated_graph",2050,1050625,"baseline","pass",1025,1025,2050,1025,0,0.039916,60000.000000,""
+"n258.txt","generated_graph",258,16641,"baseline","pass",129,129,258,129,0,0.004000,60000.000000,""
+"n514.txt","generated_graph",514,66049,"baseline","pass",257,257,514,257,0,0.007834,60000.000000,""
